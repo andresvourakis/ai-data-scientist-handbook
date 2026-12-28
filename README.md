@@ -133,6 +133,7 @@ This section lists **learning resources** that go beyond generic theory and eith
 |----------|----------------|---------------------|
 | [Agentic Analytics System Map](https://futureproofds.com/tools/agentic-analytics-system?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=ai_data_scientist_handbook) | The components of an AI analytics agent, explained. | Free and interactive: see how an AI analyst answers a data question, step by step. |
 | [Evals, Step by Step](https://futureproofds.com/tools/ai-evals?utm_source=github&utm_medium=readme&utm_campaign=andres_vourakis_github&utm_content=ai_data_scientist_handbook) | How to test whether an AI agent's answers are correct. | Free and interactive: learn to tell a correct answer from a convincing one. |
+| [AI agent tools dataset (Dec 2026)](https://agentparts.dev/data/editions/2026-12-28/) | Explore 12 SQL questions about 451 tool profiles. | Check which tools meet two conditions together. Inspect the denominator, matching rows and sources. |
 
 ### YouTube Channels
 
